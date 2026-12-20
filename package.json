@@ -33,5 +33,10 @@
   },
   "engines": {
     "node": ">=20.18.0"
+  },
+  "overrides": {
+    "jayson": {
+      "ws": "7.5.16"
+    }
   }
 }
